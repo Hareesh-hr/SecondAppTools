@@ -9,7 +9,14 @@ public class App {
         ///hehjehkjedhdhdhhddjfhdjhdhjfdhhjdh
     }
     
+<<<<<<< HEAD
     public void m2() {
     	
     }
+=======
+    public void m1() {
+    	
+    }
+    
+>>>>>>> stash
 }
