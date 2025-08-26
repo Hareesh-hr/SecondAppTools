@@ -8,4 +8,8 @@ public class App {
         System.out.println("Hello World!");
         ///hehjehkjedhdhdhhddjfhdjhdhjfdhhjdh
     }
+    
+    public void m2() {
+    	
+    }
 }
