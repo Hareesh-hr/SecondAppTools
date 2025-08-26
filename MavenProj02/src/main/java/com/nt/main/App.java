@@ -8,22 +8,15 @@ public class App {
         System.out.println("Hello World!");
         ///hehjehkjedhdhdhhddjfhdjhdhjfdhhjdh
     }
-    
-<<<<<<< HEAD
-<<<<<<< HEAD
+
     public void m2() {
     	
     }
-=======
+
     public void m1() {
     	
     }
     
->>>>>>> stash
-=======
-    public void m1() {
-    	
-    }
-    
->>>>>>> stash
+
+
 }
