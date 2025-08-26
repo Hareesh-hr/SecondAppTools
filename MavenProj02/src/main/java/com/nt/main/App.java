@@ -10,9 +10,16 @@ public class App {
     }
     
 <<<<<<< HEAD
+<<<<<<< HEAD
     public void m2() {
     	
     }
+=======
+    public void m1() {
+    	
+    }
+    
+>>>>>>> stash
 =======
     public void m1() {
     	
